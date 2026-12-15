@@ -1,0 +1,19 @@
+// L = {0^(2^n) | n >= 0}: en cada pasada tacha uno de cada dos ceros; acepta si queda uno.
+estados: q1, q2, q3, q4, q5, qa
+entrada: 0
+cinta: 0, x, B
+blanco: B
+inicial: q1
+aceptacion: qa
+q1, 0 > q2, B, R
+q2, x > q2, x, R
+q2, B > qa, B, R
+q2, 0 > q3, x, R
+q3, x > q3, x, R
+q3, 0 > q4, 0, R
+q3, B > q5, B, L
+q4, x > q4, x, R
+q4, 0 > q3, x, R
+q5, 0 > q5, 0, L
+q5, x > q5, x, L
+q5, B > q2, B, R

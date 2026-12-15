@@ -1,0 +1,40 @@
+// Variante que reconoce L pero no decide: si faltan letras c avanza a la derecha sin fin.
+estados: q0, q1, q2, q3, q4, q5, q6, q7, q8, q9, q10, q11, q12, qa, q13
+entrada: a, b, c
+cinta: a, b, c, X, Y, Z, B
+blanco: B
+inicial: q0
+aceptacion: qa
+q0, a > q1, a, R
+q1, a > q1, a, R
+q1, b > q2, b, R
+q2, b > q2, b, R
+q2, c > q3, c, R
+q3, c > q3, c, R
+q3, B > q4, B, L
+q4, a > q4, a, L
+q4, b > q4, b, L
+q4, c > q4, c, L
+q4, B > q5, B, R
+q5, a > q6, X, R
+q5, b > q12, b, R
+q6, a > q6, a, R
+q6, b > q7, Y, R
+q7, b > q7, b, R
+q7, Z > q7, Z, R
+q7, c > q8, Z, L
+q8, Z > q8, Z, L
+q8, b > q8, b, L
+q8, Y > q9, Y, R
+q9, b > q7, Y, R
+q9, Z > q10, Z, L
+q10, Y > q10, b, L
+q10, a > q11, a, L
+q10, X > q5, X, R
+q11, a > q11, a, L
+q11, X > q5, X, R
+q12, b > q12, b, R
+q12, Z > q12, Z, R
+q12, B > qa, B, R
+q7, B > q13, B, R
+q13, B > q13, B, R
