@@ -7,14 +7,11 @@
 - **Unidad de Aprendizaje:** Teoría de la Computación
 - **Carrera:** Ingeniería en Sistemas Computacionales
 - **Profesor:** Gabriel Hurtado Aviles
-- **Fecha de entrega:** 14/12/26
+- **Fecha de entrega:** la indicada en Classroom
 
-## Nombres de los integrantes del equipo
+## Nombre del alumno
 
-- Iker Gael Cruz Vargas
-- Maria Fernanda Santos Fuentes
-- Perla Santos Martinez
-
+- Ángel Saúl Hernández Aguilar
 
 ---
 
