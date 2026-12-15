@@ -1,0 +1,4 @@
+# Expresiones aritmeticas con + y *, parentesis e identificadores (i).
+E -> E + T | T
+T -> T * F | F
+F -> ( E ) | i

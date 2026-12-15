@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<structure>
+  <type>grammar</type>
+  <production>
+    <left>E</left>
+    <right>E+T</right>
+  </production>
+  <production>
+    <left>E</left>
+    <right>T</right>
+  </production>
+  <production>
+    <left>T</left>
+    <right>T*F</right>
+  </production>
+  <production>
+    <left>T</left>
+    <right>F</right>
+  </production>
+  <production>
+    <left>F</left>
+    <right>(E)</right>
+  </production>
+  <production>
+    <left>F</left>
+    <right>i</right>
+  </production>
+</structure>
