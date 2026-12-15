@@ -1,0 +1,8 @@
+# multiplicacion-reconocedora · reconoce · limite: 2000
+# entrada (λ = vacia), resultado esperado y contenido final de la cinta (- sin revisar)
+abc                  acepta      XbZ
+aabbcccc             acepta      XXbbZZZZ
+ab                   rechaza     ab
+abcc                 rechaza     XbZc
+aabbccc              inconcluso  -
+abbc                 inconcluso  -

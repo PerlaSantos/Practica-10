@@ -1,0 +1,12 @@
+# multiplicacion · decide · limite: 1000
+# entrada (λ = vacia), resultado esperado y contenido final de la cinta (- sin revisar)
+abc                  acepta      XbZ
+abbcc                acepta      XbbZZ
+aabcc                acepta      XXbZZ
+aabbcccc             acepta      XXbbZZZZ
+aaabbcccccc          acepta      XXXbbZZZZZZ
+λ                    rechaza     λ
+ab                   rechaza     ab
+abcc                 rechaza     XbZc
+aabbccc              rechaza     XXYYZZZ
+acb                  rechaza     acb

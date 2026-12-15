@@ -1,0 +1,12 @@
+# potencias-de-dos · decide · limite: 1000
+# entrada (λ = vacia), resultado esperado y contenido final de la cinta (- sin revisar)
+0                    acepta      λ
+00                   acepta      x
+0000                 acepta      xxx
+00000000             acepta      xxxxxxx
+0000000000000000     acepta      xxxxxxxxxxxxxxx
+λ                    rechaza     λ
+000                  rechaza     x0
+00000                rechaza     x0x0
+000000               rechaza     xxx0x
+000000000000         rechaza     xxxxxxx0xxx

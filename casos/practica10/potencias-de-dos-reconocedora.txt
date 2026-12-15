@@ -1,0 +1,7 @@
+# potencias-de-dos-reconocedora · reconoce · limite: 2000
+# entrada (λ = vacia), resultado esperado y contenido final de la cinta (- sin revisar)
+0                    acepta      λ
+0000                 acepta      xxx
+λ                    rechaza     λ
+000                  inconcluso  -
+000000               inconcluso  -
